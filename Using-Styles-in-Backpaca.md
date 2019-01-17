@@ -5,6 +5,7 @@ This document is a guide to writing Styles for Backpaca. It answers the question
 ## Dependencies
 
 @zeit/next-less has been added as a dependency to allow React style CSS imports, and to handle LESS compilation. Basic documentation can be found at NPM: https://www.npmjs.com/package/@zeit/next-less
+
 If you can find full documentation from Zeit, please add the link here.
 
 ## Global Styles
@@ -23,4 +24,5 @@ Whenever creating a class for use in a component, please prefix the class with t
 ## Semantic UI components
 
 Semantic UI components have names that mirror HTML elements, creating the possibility for confusion. For example, the Semantic UI component "Form" will render as: `<form class="ui form">`
+
 In this case, using "Form" as a CSS selector will select all html forms. To select just Semantic UI elements, and not regular HTML forms, use the selector ".ui.form" - as a general rule, avoid situations where this would be necessary.
