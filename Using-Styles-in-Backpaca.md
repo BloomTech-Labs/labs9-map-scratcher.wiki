@@ -15,6 +15,7 @@ The file /frontend/less/index.less will be compiled and included in all pages, v
 ## React style LESS imports
 
 You can make LESS styles available to a component via an include statement, such as: include './scratcher.less';
+
 To apply the style to your component, give the component a className which corresponds to a class declaration within the less file. Please store component specific styles in a LESS file in the same directory as the component.
 
 ## Naming conventions
