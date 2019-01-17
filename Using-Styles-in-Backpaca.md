@@ -22,6 +22,10 @@ To apply the style to your component, give the component a className which corre
 
 Whenever creating a class for use in a component, please prefix the class with the component name, such as "scratcher_title". This will prevent conflicts between multiple components separately defining title classes. (This doesn't preclude the use of a global title class within multiple components, which would be defined in the global LESS folder).
 
+Sub components names formed from multiple words should be joined with a hyphen, like this: scratcher_full-map
+
+All class names should be lowercase.
+
 ## Semantic UI components
 
 Semantic UI components have names that mirror HTML elements, creating the possibility for confusion. For example, the Semantic UI component "Form" will render as: `<form class="ui form">`
