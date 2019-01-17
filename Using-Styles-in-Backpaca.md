@@ -22,5 +22,5 @@ Whenever creating a class for use in a component, please prefix the class with t
 
 ## Semantic UI components
 
-Semantic UI components have names that mirror HTML elements, creating the possibility for confusion. For example, the Semantic UI component "Form" will render as: <form class="ui form">
+Semantic UI components have names that mirror HTML elements, creating the possibility for confusion. For example, the Semantic UI component "Form" will render as: `<form class="ui form">`
 In this case, using "Form" as a CSS selector will select all html forms. To select just Semantic UI elements, and not regular HTML forms, use the selector ".ui.form" - as a general rule, avoid situations where this would be necessary.
