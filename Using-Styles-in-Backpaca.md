@@ -10,7 +10,7 @@ If you can find full documentation from Zeit, please add the link here.
 
 ## Global Styles
 
-The file /frontend/less/index.less will be compiled and included in all pages, via the _app.js page component. Please keep index.less clean, containing only import statements. Please place all other CSS declarations into appropriate files within the /frontend/less directory.
+The file /frontend/less/index.less will be compiled and included in all pages, via the _app.js page component. Please keep index.less clean, containing only import statements. Please place all other CSS declarations into appropriate files within the /frontend/less directory. The use of global styles doesn't require an import statement.
 
 ## React style LESS imports
 
